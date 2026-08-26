@@ -1,3 +1,3 @@
 # lojavirtual
 
-Texto alterado (01)
+Texto alterado (01) 01001
